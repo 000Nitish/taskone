@@ -1,0 +1,11 @@
+CREATE DATABASE taksone;
+USE taksone;
+CREATE TABLE IF NOT EXISTS inquiries (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    address TEXT NOT NULL,
+    car_options VARCHAR(255) NOT NULL, 
+    submission_date DATETIME DEFAULT CURRENT_TIMESTAMP
+);
